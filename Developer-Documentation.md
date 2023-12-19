@@ -7,7 +7,13 @@ The following documentation is meant to help developers setup a local environmen
    - [Poetry](https://python-poetry.org/docs/#installation)
 2. Clone this repository.
 3. Change directory to the repository.
-4. Install *project* dependencies from `pyproject.toml` file:
+4. Create and activate a virtual environment:
+   ```
+   # for example
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+5. Install *project* dependencies from `pyproject.toml` file:
    ```
    poetry install
    ```
